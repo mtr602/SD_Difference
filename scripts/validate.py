@@ -103,7 +103,7 @@ def legacy_acs_states(year, table, lines):
 
 def write_csv(filename, header, rows):
     with (ROOT / "data" / filename).open("w", newline="") as handle:
-        writer = csv.writer(handle)
+        writer = csv.writer(handle, lineterminator="\n")
         writer.writerow(header)
         writer.writerows(rows)
 
@@ -293,7 +293,7 @@ def main():
                 key = year, state, variable
                 if variable == "abortion_ban_effective_dates":
                     status = "partial_policy_evidence" if events[year, state] else "policy_chronology_unverified"
-                    source = "CRS R47595, versions 19 and 20"
+                    source = "Policy inventory and cited event sources"
                 else:
                     status, source = coverage.get(key, ("missing", ""))
                     if year == 2020 and variable == "female_educational_attainment" and status == "missing":
