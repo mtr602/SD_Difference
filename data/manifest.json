@@ -7175,8 +7175,47 @@
     "sha256": "567ec0d62ac6c1ca628a85a0c9daf10ad5a8c2ea1e7eaa1272119855e20eacbc"
   },
   {
-    "path": "policy/tennessee-trigger-release.html",
-    "url": "https://www.tn.gov/attorneygeneral/news/2022/7/26/pr22-25.html",
+    "path": "policy/kentucky-2017-sb5.html",
+    "url": "https://apps.legislature.ky.gov/record/17rs/SB5.html",
+    "bytes": 37994,
+    "sha256": "58ba99d9bd0ab727f727ca2483f0a73d1282425cd3e5f113e1dfcc2529dfce57"
+  },
+  {
+    "path": "policy/north-dakota-2025-opinion-notice.html",
+    "url": "https://www.ndcourts.gov/news/north-dakota/north-dakota-supreme-court/opinions/new-opinion-november-21-2025",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "policy/kentucky-2017-sb5.pdf",
+    "url": "https://apps.legislature.ky.gov/recorddocuments/bill/17RS/sb5/bill.pdf",
+    "bytes": 203350,
+    "sha256": "0e9a09e49756579c840264fc29fd69958741063ad763cc139ac650ff1d36900a"
+  },
+  {
+    "path": "policy/kentucky-ag-trigger-advisory.pdf",
+    "url": "https://www.ag.ky.gov/Press%20Release%20Attachments/Human%20Life%20Protection%20Act%20Advisory.pdf",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "policy/south-dakota-trigger-release.html",
+    "url": "https://news.sd.gov/news?id=news_kb_article_view&sys_id=92e8a54c1b10a9506e4aa97ae54bcb9d",
+    "bytes": 979005,
+    "sha256": "a3738a93a99a690b0ce54cdd5ead56f6ee82f086f7d0f49c2166c16471aecd81"
+  },
+  {
+    "path": "policy/georgia-sistersong-2022-11th-circuit.pdf",
+    "url": "https://media.ca11.uscourts.gov/opinions/pub/files/202013024.pdf",
+    "bytes": 91476,
+    "sha256": "5583c1e0ec31f34b295b2b18c344101fcb913a7618b47f5b68255fe81640888e"
+  },
+  {
+    "path": "policy/ohio-revised-code-2919.195.html",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-2919.195",
+    "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+    "path": "policy/mississippi-2019-sb2116.html",
+    "url": "https://billstatus.lbo.ms.gov/sessions/2019/measures/SB/2116",
     "error": "HTTP Error 403: Forbidden"
   }
 ]

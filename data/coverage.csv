@@ -817,7 +817,7 @@ year,state,variable,status,source
 2017,KY,female_unemployment_rate,published_acs_1_year,B23001
 2017,KY,live_births,final,nchs/fertility-state.json
 2017,KY,general_fertility_rate,final,nchs/fertility-state.json
-2017,KY,abortion_ban_effective_dates,policy_chronology_unverified,"CRS R47595, versions 19 and 20"
+2017,KY,abortion_ban_effective_dates,partial_policy_evidence,"CRS R47595, versions 19 and 20"
 2017,LA,female_age_distribution,published_acs_1_year,B01001
 2017,LA,female_educational_attainment,published_acs_1_year,B15002
 2017,LA,median_household_income,published_acs_1_year,B19013
@@ -1566,7 +1566,7 @@ year,state,variable,status,source
 2019,MS,female_unemployment_rate,published_acs_1_year,B23001
 2019,MS,live_births,final,nchs/fertility-state.json
 2019,MS,general_fertility_rate,final,nchs/fertility-state.json
-2019,MS,abortion_ban_effective_dates,policy_chronology_unverified,"CRS R47595, versions 19 and 20"
+2019,MS,abortion_ban_effective_dates,partial_policy_evidence,"CRS R47595, versions 19 and 20"
 2019,MO,female_age_distribution,published_acs_1_year,B01001
 2019,MO,female_educational_attainment,published_acs_1_year,B15002
 2019,MO,median_household_income,published_acs_1_year,B19013
@@ -1643,7 +1643,7 @@ year,state,variable,status,source
 2019,OH,female_unemployment_rate,published_acs_1_year,B23001
 2019,OH,live_births,final,nchs/fertility-state.json
 2019,OH,general_fertility_rate,final,nchs/fertility-state.json
-2019,OH,abortion_ban_effective_dates,policy_chronology_unverified,"CRS R47595, versions 19 and 20"
+2019,OH,abortion_ban_effective_dates,partial_policy_evidence,"CRS R47595, versions 19 and 20"
 2019,OK,female_age_distribution,published_acs_1_year,B01001
 2019,OK,female_educational_attainment,published_acs_1_year,B15002
 2019,OK,median_household_income,published_acs_1_year,B19013
@@ -2518,7 +2518,7 @@ year,state,variable,status,source
 2022,GA,female_unemployment_rate,published_acs_1_year,B23001
 2022,GA,live_births,final,nchs/fertility-state.json
 2022,GA,general_fertility_rate,final,nchs/fertility-state.json
-2022,GA,abortion_ban_effective_dates,policy_chronology_unverified,"CRS R47595, versions 19 and 20"
+2022,GA,abortion_ban_effective_dates,partial_policy_evidence,"CRS R47595, versions 19 and 20"
 2022,HI,female_age_distribution,published_acs_1_year,B01001
 2022,HI,female_educational_attainment,published_acs_1_year,B15002
 2022,HI,median_household_income,published_acs_1_year,B19013
@@ -2567,7 +2567,7 @@ year,state,variable,status,source
 2022,KY,female_unemployment_rate,published_acs_1_year,B23001
 2022,KY,live_births,final,nchs/fertility-state.json
 2022,KY,general_fertility_rate,final,nchs/fertility-state.json
-2022,KY,abortion_ban_effective_dates,policy_chronology_unverified,"CRS R47595, versions 19 and 20"
+2022,KY,abortion_ban_effective_dates,partial_policy_evidence,"CRS R47595, versions 19 and 20"
 2022,LA,female_age_distribution,published_acs_1_year,B01001
 2022,LA,female_educational_attainment,published_acs_1_year,B15002
 2022,LA,median_household_income,published_acs_1_year,B19013
@@ -2735,7 +2735,7 @@ year,state,variable,status,source
 2022,SD,female_unemployment_rate,published_acs_1_year,B23001
 2022,SD,live_births,final,nchs/fertility-state.json
 2022,SD,general_fertility_rate,final,nchs/fertility-state.json
-2022,SD,abortion_ban_effective_dates,policy_chronology_unverified,"CRS R47595, versions 19 and 20"
+2022,SD,abortion_ban_effective_dates,partial_policy_evidence,"CRS R47595, versions 19 and 20"
 2022,TN,female_age_distribution,published_acs_1_year,B01001
 2022,TN,female_educational_attainment,published_acs_1_year,B15002
 2022,TN,median_household_income,published_acs_1_year,B19013
@@ -3736,7 +3736,7 @@ year,state,variable,status,source
 2025,ND,female_unemployment_rate,published_acs_1_year,B23001
 2025,ND,live_births,final,"NCHS User Guide, Table 2"
 2025,ND,general_fertility_rate,calculated_from_official_final_inputs,"NCHS User Guide, Tables 2 and Population 2"
-2025,ND,abortion_ban_effective_dates,policy_chronology_unverified,"CRS R47595, versions 19 and 20"
+2025,ND,abortion_ban_effective_dates,partial_policy_evidence,"CRS R47595, versions 19 and 20"
 2025,OH,female_age_distribution,published_acs_1_year,B01001
 2025,OH,female_educational_attainment,published_acs_1_year,B15002
 2025,OH,median_household_income,published_acs_1_year,B19013

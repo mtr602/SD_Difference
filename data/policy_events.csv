@@ -1,8 +1,24 @@
 state,date,event_type,provision,source,notes
+WI,2016-02-01,statutory_effective,Wis. Stat. § 253.107,2015 Wisconsin Act 56 section 9,First day of seventh month starting after publication on July 21 2015
+KY,2017-01-09,statutory_effective,Kentucky 2017 Acts chapter 5,Kentucky General Assembly SB 5 bill history and emergency clause,20 weeks post-fertilization with statutory exceptions
+MS,2019-07-01,statutory_effective,Mississippi SB 2116,Mississippi Legislature official bill status,Cardiac-activity restriction. Litigation and enforcement intervals require separate verification
+OH,2019-07-11,statutory_effective,Ohio Rev. Code § 2919.195,Ohio Revised Code official effective-date history,Cardiac-activity restriction. Litigation and enforcement intervals require separate verification
 TX,2021-09-01,statutory_effective,SB 8,TX 87R SB 8 section 12,Private civil enforcement of cardiac-activity restriction
+AL,2022-06-24,injunction_lifted,Ala. Code § 26-23H-4,Alabama Attorney General June 24 2022 release,Emergency motion to lift injunction granted
+AR,2022-06-24,trigger_activation,Ark. Code Ann. § 5-61-304,Arkansas Senate June 24 2022 statement and CRS LSB10779.5 Table 2,Attorney general certification
+KY,2022-06-24,trigger_activation,KRS 311.772,Kentucky Attorney General Human Life Protection Act Advisory,Date confirmed in advisory. Litigation and enforcement intervals require separate verification
+MO,2022-06-24,trigger_activation,Mo. Rev. Stat. § 188.017,Missouri Revisor note and CRS LSB10779.5 Table 2,Attorney general notification and governor proclamation
+OK,2022-06-24,trigger_activation,Okla. Stat. tit. 21 § 861,Oklahoma Attorney General June 24 2022 certification,Certification stated that section 861 was immediately enforceable
+SD,2022-06-24,trigger_activation,SDCL 22-17-5.1,South Dakota governor and legislative leadership June 24 2022 release,Effective when the U.S. Supreme Court recognized state authority
+UT,2022-06-24,trigger_activation,Utah Code Ann. § 76-7a-201,CRS LSB10779.5 Table 2,Certification date. Litigation and enforcement intervals require separate verification
+TN,2022-06-28,injunction_lifted,Tenn. Code Ann. § 39-15-216,Sixth Circuit order June 28 2022,Cardiac-activity restriction
+MS,2022-07-07,trigger_activation,Miss. Code § 41-41-45,Mississippi Secretary of State and CRS LSB10779.5 Table 2,Ten days after June 27 publication
+GA,2022-07-20,injunction_vacated,O.C.G.A. § 16-12-141(b),Eleventh Circuit SisterSong opinion No. 20-13024,Opinion vacated federal injunction
+ID,2022-08-25,trigger_activation,Idaho Code § 18-622,U.S. Department of Justice August 2 2022 release,Stated effective date. Separate EMTALA litigation limited application
+TN,2022-08-25,trigger_activation,Tenn. Code Ann. § 39-15-213,Tennessee Attorney General July 26 2022 letter,Activation 30 days after Dobbs judgment issuance
 TX,2022-08-25,trigger_activation,Health and Safety Code chapter 170A,Texas State Law Library trigger-law FAQ,Effective date uses issuance of the Supreme Court judgment
-IN,2022-09-15,statutory_effective,Ind. Code § 16-34-2-1,CRS R47595.20 Table 1,Statutory date. Litigation and enforcement intervals require separate verification
 WV,2022-09-13,statutory_effective,W. Va. Code § 16-2R-3,CRS R47595.20 Table 1,Date reported by CRS for the law
+IN,2022-09-15,statutory_effective,Ind. Code § 16-34-2-1,CRS R47595.20 Table 1,Statutory date. Litigation and enforcement intervals require separate verification
 WY,2023-03-17,repeal,Wyo. Stat. Ann. § 35-6-102,CRS R47595.20 Table 1,Repeal of earlier trigger provision
 UT,2023-05-03,statutory_effective,Utah Code Ann. § 76-7-301(7),CRS R47595.20 Table 1,Clinic restriction. Litigation and enforcement intervals require separate verification
 NE,2023-05-22,statutory_effective,Neb. Rev. Stat. Ann. § 71-6915,CRS R47595.20 Table 4,12-week restriction
@@ -10,18 +26,9 @@ SC,2023-05-25,statutory_effective,S.C. Code Ann. § 44-41-630,CRS R47595.20 Tabl
 ID,2023-05-30,amendment_effective,Idaho Code § 18-8804,CRS R47595.20 Table 2,Effective date noted in connection with amendments to the cardiac-activity law
 NC,2023-07-01,statutory_effective,N.C. Gen. Stat. § 90-21.81A,CRS R47595.20 Table 4,12-week restriction
 IA,2023-07-14,statutory_effective,Iowa Code § 146E.2,CRS R47595.20 Table 2,Statutory date. Litigation and enforcement intervals require separate verification
+IN,2023-08-21,post_injunction_effective,Ind. Code Ann. § 16-34-2-1,Indiana Department of Health Abortion Information Center,Date of certification under court rules
 FL,2024-05-01,trigger_activation,Fla. Stat. Ann. § 390.0111,CRS R47595.20 Tables 2 and 5,Six-week restriction activated and earlier 15-week law repealed
 AZ,2024-09-14,repeal,Ariz. Rev. Stat. § 13-3603,CRS R47595.20 Table 1,Effective date attributed by CRS to the Arizona attorney general
 AZ,2024-11-25,constitutional_amendment,Proposition 139,CRS R47595.20 Table 5,Effective upon election certification
-WI,2016-02-01,statutory_effective,Wis. Stat. § 253.107,2015 Wisconsin Act 56 section 9,First day of seventh month starting after publication on July 21 2015
 WI,2025-07-02,judicial_decision,Wis. Stat. § 940.04(1),CRS R47595.20 Table 1,Wisconsin Supreme Court held this section does not ban abortion
-AL,2022-06-24,injunction_lifted,Ala. Code § 26-23H-4,Alabama Attorney General June 24 2022 release,Emergency motion to lift injunction granted
-AR,2022-06-24,trigger_activation,Ark. Code Ann. § 5-61-304,Arkansas Senate June 24 2022 statement and CRS LSB10779.5 Table 2,Attorney general certification
-MO,2022-06-24,trigger_activation,Mo. Rev. Stat. § 188.017,Missouri Revisor note and CRS LSB10779.5 Table 2,Attorney general notification and governor proclamation
-OK,2022-06-24,trigger_activation,Okla. Stat. tit. 21 § 861,Oklahoma Attorney General June 24 2022 certification,Certification stated that section 861 was immediately enforceable
-UT,2022-06-24,trigger_activation,Utah Code Ann. § 76-7a-201,CRS LSB10779.5 Table 2,Certification date. Litigation and enforcement intervals require separate verification
-TN,2022-06-28,injunction_lifted,Tenn. Code Ann. § 39-15-216,Sixth Circuit order June 28 2022,Cardiac-activity restriction
-MS,2022-07-07,trigger_activation,Miss. Code § 41-41-45,Mississippi Secretary of State and CRS LSB10779.5 Table 2,Ten days after June 27 publication
-ID,2022-08-25,trigger_activation,Idaho Code § 18-622,U.S. Department of Justice August 2 2022 release,Stated effective date. Separate EMTALA litigation limited application
-TN,2022-08-25,trigger_activation,Tenn. Code Ann. § 39-15-213,Tennessee Attorney General July 26 2022 letter,Activation 30 days after Dobbs judgment issuance
-IN,2023-08-21,post_injunction_effective,Ind. Code Ann. § 16-34-2-1,Indiana Department of Health Abortion Information Center,Date of certification under court rules
+ND,2025-11-21,judicial_decision,N.D.C.C. chapter 12.1-19.1,North Dakota Supreme Court Docket 20240291 official filing notice,Decision reversed district court judgment declaring chapter unconstitutional and void
